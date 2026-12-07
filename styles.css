@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu+Sans:wght@400;500;600;700&display=swap");
+
 /* ==========================================================================
    LOONMARS SPACE LAB — STYLES
    Design tokens are declared as CSS variables in :root — edit values there
@@ -25,9 +27,9 @@
   --muted-2: #7c869e;
 
   /* Type — single clean sans-serif used everywhere, per site preference */
-  --font-display: "Barlow", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-body: "Barlow", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: "Barlow", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Ubuntu Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Ubuntu Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Ubuntu Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* Layout */
   --max-w: 1180px;
