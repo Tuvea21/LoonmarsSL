@@ -58,76 +58,27 @@
       </a>
     </div>
 
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="active" data-nav>Início</a>
 
-
-<!--:Nova navbar e menu  inicial-->
-
-
-    <button class="mega-menu-trigger" id="megaMenuBtn">
-    <span>☰</span>
-    <span>Menu</span>
-</button>
-
-<div class="mega-menu" id="megaMenu">
-
-    <div class="mega-menu-overlay"></div>
-
-    <div class="mega-menu-panel">
-
-        <button class="mega-close" id="megaClose">
-            ✕
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+          Sobre a Loonmars <span class="caret">▾</span>
         </button>
-
-        <div class="mega-col">
-
-            <h3>LOONMARS</h3>
-
-            <a href="index.html">Início</a>
-            <a href="sobre.html">Sobre a Loonmars</a>
-            <a href="projectos.html">Projectos</a>
-            <a href="newsletter.html">Eventos</a>
-            <a href="midia.html">Mídia</a>
-            <a href="contacto.html">Contacto</a>
-
+        <div class="nav-dropdown-menu">
+          <a href="sobre.html" data-nav>Sobre a Loonmars</a>
+          <a href="projectos.html" data-nav>Projectos</a>
+          <a href="midia.html" data-nav>Mídia</a>
         </div>
+      </div>
 
-        <div class="mega-col">
+      <a href="newsletter.html" data-nav>Newsletter e eventos</a>
+      <a href="contacto.html" class="nav-cta" data-nav>Contacto</a>
+    </nav>
 
-            <h3>PROGRAMAS</h3>
-
-            <a href="#">CubeSat</a>
-            <a href="#">Observação da Terra</a>
-            <a href="#">Arquitetura Espacial</a>
-            <a href="#">Educação STEM</a>
-            <a href="#">Laboratórios</a>
-
-        </div>
-
-        <div class="mega-col mega-description">
-
-            <h3>LOONMARS SPACE LAB</h3>
-
-            <p>
-                Startup moçambicana dedicada à investigação,
-                desenvolvimento e inovação em sistemas espaciais.
-            </p>
-
-            <p>
-                Ultra Limites, Beyond Gravity.
-            </p>
-
-        </div>
-
-    </div>
-
-</div>
-
-<!--: Fim da Nova navbar e menu  inicial-->
-
-
-
-
-
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
